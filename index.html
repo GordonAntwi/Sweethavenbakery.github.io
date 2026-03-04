@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Haven Bakery - Artisan Baked Goods & French Pastries</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ==================== PAGE LOADER ==================== -->
+    <div class="loader" id="loader">
+        <div class="loader-spinner">🥐</div>
+    </div>
+
+    <!-- ==================== FLOATING BACKGROUND ELEMENTS ==================== -->
+    <div class="floating-elements">
+        <div class="floating-icon">🥐</div>
+        <div class="floating-icon">🎂</div>
+        <div class="floating-icon">☕</div>
+        <div class="floating-icon">🥧</div>
+        <div class="floating-icon">🧁</div>
+        <div class="floating-icon">🍰</div>
+    </div>
+
+    <!-- ==================== HEADER & NAVIGATION ==================== -->
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">
+                <span>🥐</span>
+                <span>Sweet Haven Bakery</span>
+            </a>
+            <button class="mobile-menu" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="order-btn" onclick="openOrderModal()">Order Online</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ==================== FEATURED BANNER ==================== -->
+    <div class="featured-banner">
+        <p>Exclusive heart-shaped cakes, chocolate boxes & romantic desserts</p>
+        <a href="#featured" class="btn">Shop Collection</a>
+    </div>
+
+    <!-- ==================== SLIDING ANNOUNCEMENT BANNER ==================== -->
+    <div class="sliding-banner">
+        <div class="sliding-text">
+            <span>⭐ Free Delivery on Orders Over ₵50</span>
+            <span>🎂 Custom Cakes for All Occasions</span>
+            <span>🥐 Fresh Baked Daily from 7 AM</span>
+            <span>☕ Premium Coffee & Pastries</span>
+            <span>⭐ Free Delivery on Orders Over ₵50</span>
+            <span>🎂 Custom Cakes for All Occasions</span>
+            <span>🥐 Fresh Baked Daily from 7 AM</span>
+            <span>☕ Premium Coffee & Pastries</span>
+        </div>
+    </div>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Artisan Baking Excellence</h1>
+            <p>Handcrafted pastries & French-inspired desserts made fresh daily</p>
+            <button class="btn" onclick="openOrderModal()">Order for Delivery</button>
+            <a href="shop.html" class="btn btn-secondary">Explore Menu</a>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURED PRODUCTS ==================== -->
+    <section id="featured">
+        <div class="container">
+            <h2 class="section-title">Something New</h2>
+            <p class="section-subtitle">Discover our latest creations and seasonal specialties</p>
+            <div class="featured-grid">
+                <div class="featured-item">
+                    <div class="featured-image"><img src="images/Birthday Cake.jpg" alt="Birthday Cake"></div>
+                    <div class="featured-badge">NEW</div>
+                    <div class="featured-content">
+                        <h3>Happy Birthday Gift</h3>
+                        <p>Beautiful celebration cake with rich flavors, personalized decorations, and custom messages. Perfect for making birthdays extra special.</p>
+                    </div>
+                </div>
+                <div class="featured-item">
+                    <div class="featured-image"><img src="images/Chocolate Delight.jpg" alt="Triple Chocolate Delight"></div>
+                    <div class="featured-badge">SIGNATURE</div>
+                    <div class="featured-content">
+                        <h3>Triple Chocolate Delight</h3>
+                        <p>Award-winning creation featuring dark, milk, and white chocolate in perfect harmony. A chocolate lover's dream.</p>
+                    </div>
+                </div>
+                <div class="featured-item">
+                    <div class="featured-image"><img src="images/Pistachio Rose Tart.jpg" alt="Pistachio Rose Tart"></div>
+                    <div class="featured-badge">SEASONAL</div>
+                    <div class="featured-content">
+                        <h3>Pistachio Rose Tart</h3>
+                        <p>Delicate French tart with pistachio cream, rose water glaze, and crushed pistachios. An elegant fusion of flavors.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DELIVERY OPTIONS ==================== -->
+    <!-- ==================== SHOP PREVIEW ==================== -->
+    <section id="shop-preview" style="background-color: var(--light);">
+        <div class="container">
+            <h2 class="section-title">From Our Shop</h2>
+            <p class="section-subtitle">A curated selection — click to explore the full menu</p>
+            <div class="product-grid">
+                <div class="product-card">
+                    <a href="shop.html#pastries"><div class="product-image"><img src="images/Butter Croissant.jpg" alt="Butter Croissant"></div></a>
+                    <div class="product-info">
+                        <h3>Butter Croissant</h3>
+                        <p>Classic flaky croissant made with European butter.</p>
+                        <a href="shop.html" class="btn">View Shop</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <a href="shop.html#pastries"><div class="product-image"><img src="images/Pain au Chocolat.jpg" alt="Pain au Chocolat"></div></a>
+                    <div class="product-info">
+                        <h3>Pain au Chocolat</h3>
+                        <p>Buttery layers wrapped around rich Belgian chocolate.</p>
+                        <a href="shop.html" class="btn">View Shop</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <a href="shop.html"><div class="product-image"><img src="images/Chocolate Delight.jpg" alt="Triple Chocolate Delight"></div></a>
+                    <div class="product-info">
+                        <h3>Triple Chocolate Delight</h3>
+                        <p>Dark, milk & white chocolate in an indulgent creation.</p>
+                        <a href="shop.html" class="btn">View Shop</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <a href="shop.html"><div class="product-image"><img src="images/Pistachio Rose Tart.jpg" alt="Pistachio Rose Tart"></div></a>
+                    <div class="product-info">
+                        <h3>Pistachio Rose Tart</h3>
+                        <p>Elegant tart with pistachio cream and rose glaze.</p>
+                        <a href="shop.html" class="btn">View Shop</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <a href="shop.html#cakes"><div class="product-image"><img src="images/Red Velvet Cake.jpg" alt="Red Velvet Cake"></div></a>
+                    <div class="product-info">
+                        <h3>Red Velvet Cake</h3>
+                        <p>Velvety cocoa cake with cream cheese frosting.</p>
+                        <a href="shop.html" class="btn">View Shop</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <a href="shop.html#pastries"><div class="product-image"><img src="images/Almond Croissant.jpg" alt="Almond Croissant"></div></a>
+                    <div class="product-info">
+                        <h3>Almond Croissant</h3>
+                        <p>Buttery croissant filled with almond cream.</p>
+                        <a href="shop.html" class="btn">View Shop</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="order" style="background-color: var(--light);">
+        <div class="container">
+            <h2 class="section-title">Delivery & Ordering</h2>
+            <p class="section-subtitle">We make it easy to enjoy Sweet Haven wherever you are</p>
+            <div class="delivery-options">
+                <div class="delivery-card">
+                    <div class="delivery-icon">📦</div>
+                    <h3>Nationwide Shipping</h3>
+                    <p>Order our signature cakes and gift boxes delivered anywhere in the country with secure packaging.</p>
+                    <button class="btn" onclick="openOrderModal()">Order Now</button>
+                </div>
+                <div class="delivery-card">
+                    <div class="delivery-icon">🏪</div>
+                    <h3>Local Pick-Up</h3>
+                    <p>Pre-order online and pick up fresh from our bakery. Skip the line and get exactly what you want.</p>
+                    <button class="btn" onclick="openOrderModal()">Schedule Pick-Up</button>
+                </div>
+                <div class="delivery-card">
+                    <div class="delivery-icon">🎉</div>
+                    <h3>Catering & Events</h3>
+                    <p>Custom dessert tables, wedding cakes, and corporate catering. Let us make your event unforgettable.</p>
+                    <a href="contact.html" class="btn">Get Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS CAROUSEL ==================== -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">What Our Customers Say</h2>
+            <div class="testimonials-carousel">
+                <button class="carousel-arrow left" onclick="prevTestimonial()">‹</button>
+                <button class="carousel-arrow right" onclick="nextTestimonial()">›</button>
+                
+                <div class="testimonial active">
+                    <p class="testimonial-text">"The best croissants I've ever tasted! The layers are perfect, buttery, and flaky. I come here every Sunday morning without fail. So proud we have this quality right here in Ghana!"</p>
+                    <p class="testimonial-author">— Abena Agyeman, Accra</p>
+                </div>
+                
+                <div class="testimonial">
+                    <p class="testimonial-text">"Sweet Haven made my wedding cake and it was absolutely stunning! Not only beautiful but the taste was incredible. All our guests were raving about this Ghanaian excellence."</p>
+                    <p class="testimonial-author">— Ama & Kwaku Mensah, Kumasi</p>
+                </div>
+                
+                <div class="testimonial">
+                    <p class="testimonial-text">"I've been ordering from Sweet Haven for our office events for years. Their catering service is impeccable and the pastries are always fresh! It's wonderful to have world-class baking here in our country."</p>
+                    <p class="testimonial-author">— Kojo Boateng, Takoradi</p>
+                </div>
+                
+                <div class="testimonial">
+                    <p class="testimonial-text">"The chocolate fudge cake is to die for! I order it for every special occasion. The quality and attention to detail is what sets Sweet Haven apart. Supporting local Ghanaian excellence!"</p>
+                    <p class="testimonial-author">— Nana Yaa Asante, Tema</p>
+                </div>
+                
+                <div class="testimonial">
+                    <p class="testimonial-text">"Attended the baking workshop and learned so much! The instructors are passionate and knowledgeable. Highly recommend to anyone wanting to learn authentic Ghanaian and artisan baking!"</p>
+                    <p class="testimonial-author">— Yaw Osei, Cape Coast</p>
+                </div>
+                
+                <div class="carousel-nav">
+                    <span class="carousel-dot active" onclick="goToTestimonial(0)"></span>
+                    <span class="carousel-dot" onclick="goToTestimonial(1)"></span>
+                    <span class="carousel-dot" onclick="goToTestimonial(2)"></span>
+                    <span class="carousel-dot" onclick="goToTestimonial(3)"></span>
+                    <span class="carousel-dot" onclick="goToTestimonial(4)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STATS SECTION ==================== -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="2">0</div>
+                    <div class="stat-label">Years of Excellence</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">Products Daily</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="3">0</div>
+                    <div class="stat-label">Certified Bakers</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PARALLAX SECTION ==================== -->
+    <div class="parallax-section" style="background-image: linear-gradient(rgba(139, 69, 19, 0.7), rgba(139, 69, 19, 0.7)), url('data:image/svg+xml,<svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 1200 400&quot;><rect fill=&quot;%23D2691E&quot; width=&quot;1200&quot; height=&quot;400&quot;/><circle fill=&quot;%238B4513&quot; cx=&quot;300&quot; cy=&quot;200&quot; r=&quot;100&quot; opacity=&quot;0.5&quot;/><circle fill=&quot;%23CD853F&quot; cx=&quot;700&quot; cy=&quot;150&quot; r=&quot;80&quot; opacity=&quot;0.5&quot;/><circle fill=&quot;%238B4513&quot; cx=&quot;1000&quot; cy=&quot;250&quot; r=&quot;90&quot; opacity=&quot;0.5&quot;/></svg>');">
+        <div class="parallax-content">
+            <h2>Baked Fresh Every Morning</h2>
+            <p>Visit us before 9 AM for the warmest, freshest pastries</p>
+        </div>
+    </div>
+
+    <!-- ==================== NEWSLETTER SECTION ==================== -->
+    <div class="newsletter">
+        <div class="container">
+            <h3>Stay Connected</h3>
+            <p>Subscribe for exclusive offers, new product launches, and baking tips</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sweet Haven Bakery</h3>
+                    <p>Artisan baked goods made with love since 2024. Quality ingredients, traditional techniques, modern flavors.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#featured">Featured Items</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#order">Nationwide Shipping</a></li>
+                        <li><a href="#order">Local Pickup</a></li>
+                        <li><a href="#order">Catering & Events</a></li>
+                        <li><a href="events.html">Baking Classes</a></li>
+                        <li><a href="contact.html">Custom Orders</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="contact.html">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sweet Haven Bakery. All rights reserved.</p>
+                <p>Made with ❤️ and the finest ingredients</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING CART ICON ==================== -->
+    <div class="cart-icon" onclick="openOrderModal()" id="cartIcon" style="position: fixed; bottom: 30px; right: 30px; background: linear-gradient(135deg, var(--pink), var(--blue)); color: white; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; cursor: pointer; box-shadow: 0 5px 20px rgba(255, 105, 180, 0.4); z-index: 9999; transition: transform 0.3s;">
+        🛒
+        <span class="cart-badge" id="cartBadge" style="position: absolute; top: -5px; right: -5px; background-color: #ff4444; color: white; width: 25px; height: 25px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; font-weight: bold;">0</span>
+    </div>
+
+    <!-- ==================== ORDER MODAL ==================== -->
+    <div id="orderModal" class="modal" style="display: none; position: fixed; z-index: 10000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.7); overflow-y: auto;">
+        <div style="background-color: white; margin: 2% auto; padding: 0; border-radius: 15px; max-width: 900px; box-shadow: 0 10px 50px rgba(0,0,0,0.3); margin-bottom: 3rem;">
+            <!-- Modal Header -->
+            <div style="background: linear-gradient(135deg, var(--pink), var(--blue)); color: white; padding: 2rem; border-radius: 15px 15px 0 0; display: flex; justify-content: space-between; align-items: center;">
+                <h2 style="margin: 0; font-size: 2rem;">🛍️ Order Online</h2>
+                <button class="close-modal" onclick="closeOrderModal()" style="background: none; border: none; color: white; font-size: 2rem; cursor: pointer;">×</button>
+            </div>
+
+            <!-- Modal Body -->
+            <div style="padding: 2rem;">
+                <!-- Order Tabs -->
+                <div class="order-tabs" style="display: flex; gap: 0.5rem; margin-bottom: 2rem; flex-wrap: wrap; border-bottom: 2px solid #eee; padding-bottom: 1rem;">
+                    <button class="order-tab active" data-tab="pastries" onclick="switchTab('pastries')" style="padding: 0.75rem 1.5rem; background: none; border: none; cursor: pointer; font-weight: bold; color: var(--primary); border-bottom: 3px solid var(--pink);">Pastries</button>
+                    <button class="order-tab" data-tab="cakes" onclick="switchTab('cakes')" style="padding: 0.75rem 1.5rem; background: none; border: none; cursor: pointer; font-weight: bold; color: #999;">Cakes</button>
+                    <button class="order-tab" data-tab="pies" onclick="switchTab('pies')" style="padding: 0.75rem 1.5rem; background: none; border: none; cursor: pointer; font-weight: bold; color: #999;">Pies</button>
+                    <button class="order-tab" data-tab="drinks" onclick="switchTab('drinks')" style="padding: 0.75rem 1.5rem; background: none; border: none; cursor: pointer; font-weight: bold; color: #999;">Drinks</button>
+                    <button class="order-tab" data-tab="cart" onclick="switchTab('cart')" style="padding: 0.75rem 1.5rem; background: none; border: none; cursor: pointer; font-weight: bold; color: #999;">Cart (<span id="cartCount">0</span>)</button>
+                </div>
+
+                <!-- Pastries Tab -->
+                <div id="pastries-tab" class="tab-content active" style="display: block;">
+                    <h3 style="margin-bottom: 1.5rem; color: var(--primary);">🥐 French Pastries</h3>
+                    <div class="order-grid" id="pastries-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1.5rem;"></div>
+                </div>
+
+                <!-- Cakes Tab -->
+                <div id="cakes-tab" class="tab-content" style="display: none;">
+                    <h3 style="margin-bottom: 1.5rem; color: var(--primary);">🎂 Celebration Cakes</h3>
+                    <div class="order-grid" id="cakes-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1.5rem;"></div>
+                </div>
+
+                <!-- Pies Tab -->
+                <div id="pies-tab" class="tab-content" style="display: none;">
+                    <h3 style="margin-bottom: 1.5rem; color: var(--primary);">🥧 Artisan Pies</h3>
+                    <div class="order-grid" id="pies-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1.5rem;"></div>
+                </div>
+
+                <!-- Drinks Tab -->
+                <div id="drinks-tab" class="tab-content" style="display: none;">
+                    <h3 style="margin-bottom: 1.5rem; color: var(--primary);">☕ Artisan Beverages</h3>
+                    <div class="order-grid" id="drinks-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1.5rem;"></div>
+                </div>
+
+                <!-- Cart Tab -->
+                <div id="cart-tab" class="tab-content" style="display: none;">
+                    <h3 style="margin-bottom: 1.5rem; color: var(--primary);">Your Cart</h3>
+                    <div id="cartItems"></div>
+
+                    <!-- Checkout Section -->
+                    <div id="checkout-section" style="display: none; margin-top: 2rem;">
+                        <!-- Order Summary -->
+                        <div style="padding: 1.5rem; background-color: var(--light); border-radius: 10px; margin-bottom: 2rem;">
+                            <h3 style="margin-bottom: 1rem; color: var(--primary); font-size: 1.2rem;">📋 Order Summary</h3>
+                            <div id="order-summary-items" style="font-size: 0.95rem;"></div>
+                        </div>
+
+                        <!-- Checkout Form -->
+                        <form style="display: grid; gap: 1rem; padding: 1.5rem; background-color: white; border: 2px solid #eee; border-radius: 10px;" onsubmit="handleCheckout(event)">
+                            <h3 style="color: var(--primary); margin-bottom: 0.5rem;">📍 Delivery Information</h3>
+                            <input type="text" id="checkout-name" placeholder="Your Full Name" required style="padding: 12px; border: 2px solid #ddd; border-radius: 8px; font-family: inherit;">
+                            <input type="email" id="checkout-email" placeholder="Your Email" required style="padding: 12px; border: 2px solid #ddd; border-radius: 8px; font-family: inherit;">
+                            <input type="tel" id="checkout-phone" placeholder="Phone Number (e.g., +1 234 567 8900)" required style="padding: 12px; border: 2px solid #ddd; border-radius: 8px; font-family: inherit;">
+                            <select id="checkout-delivery" required style="padding: 12px; border: 2px solid #ddd; border-radius: 8px; font-family: inherit;">
+                                <option value="">Select Delivery Method</option>
+                                <option value="pickup">🏪 Local Pickup (Free)</option>
+                                <option value="delivery">🚚 Same-Day Delivery (₵10)</option>
+                                <option value="shipping">📦 Nationwide Shipping (₵15)</option>
+                            </select>
+                            <input type="text" id="checkout-address" placeholder="Street Address" required style="padding: 12px; border: 2px solid #ddd; border-radius: 8px; font-family: inherit;">
+                            <input type="date" id="checkout-date" required style="padding: 12px; border: 2px solid #ddd; border-radius: 8px; font-family: inherit;">
+                            <textarea id="checkout-notes" placeholder="Special Instructions (optional)" rows="2" style="padding: 12px; border: 2px solid #ddd; border-radius: 8px; font-family: inherit; resize: vertical;"></textarea>
+                            <button type="submit" class="btn" style="margin: 0; padding: 15px; font-size: 1.1rem; font-weight: bold;">Complete Order & Submit for Negotiation 🎉</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="js/script.js"></script>
+    <script>
+        function handleCheckout(event) {
+            event.preventDefault();
+            if (cart.length === 0) {
+                alert('❌ Your cart is empty! Please add items before checkout.');
+                return;
+            }
+
+            const name = document.getElementById('checkout-name').value;
+            const email = document.getElementById('checkout-email').value;
+            const phone = document.getElementById('checkout-phone').value;
+            const delivery = document.getElementById('checkout-delivery').value;
+            const address = document.getElementById('checkout-address').value;
+            const date = document.getElementById('checkout-date').value;
+            const notes = document.getElementById('checkout-notes').value;
+
+            // Calculate totals
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const deliveryFee = delivery === 'shipping' ? 15 : delivery === 'delivery' ? 10 : 0;
+            const tax = subtotal * 0.08;
+            const total = subtotal + deliveryFee + tax;
+
+            // Build order details for negotiation/follow-up
+            const itemsList = cart.map(item => 
+                `• ${item.name} (Qty: ${item.quantity}) @ ₵${item.price.toFixed(2)} each = ₵${(item.price * item.quantity).toFixed(2)}`
+            ).join('\n');
+
+            const orderSummary = `✅ ORDER SUBMITTED FOR REVIEW!\n\n` +
+                `👤 CUSTOMER INFO:\n` +
+                `   Name: ${name}\n` +
+                `   Email: ${email}\n` +
+                `   Phone: ${phone}\n\n` +
+                `📦 ITEMS ORDERED:\n${itemsList}\n\n` +
+                `💰 PRICING SUMMARY:\n` +
+                `   Subtotal: ₵${subtotal.toFixed(2)}\n` +
+                `   Delivery Fee (${delivery}): ₵${deliveryFee.toFixed(2)}\n` +
+                `   Tax (8%): ₵${tax.toFixed(2)}\n   ───────────────────────\n` +
+                `   TOTAL: ₵${total.toFixed(2)}\n\n` +
+                `📍 DELIVERY:\n` +
+                `   Method: ${delivery.toUpperCase()}\n` +
+                `   Address: ${address}\n` +
+                `   Date: ${date}\n` +
+                `   Special Instructions: ${notes || 'None'}\n\n` +
+                `✨ We'll contact you shortly to:\n` +
+                `  • Confirm your order\n` +
+                `  • Discuss & negotiate pricing\n` +
+                `  • Finalize delivery details`;
+
+            alert(orderSummary);
+
+            // Log complete order data (for backend/API integration)
+            const orderData = {
+                customer: { name, email, phone },
+                items: cart,
+                delivery: { method: delivery, address, date },
+                notes: notes,
+                subtotal: subtotal,
+                tax: tax,
+                delivery_fee: deliveryFee,
+                total: total,
+                submitted_at: new Date().toISOString()
+            };
+            console.log('📊 Complete Order Data (for backend):', orderData);
+
+            // Reset and close
+            cart = [];
+            updateCart();
+            closeOrderModal();
+        }
+
+        // Cart icon hover effect
+        document.getElementById('cartIcon').addEventListener('mouseenter', function() {
+            this.style.transform = 'scale(1.1)';
+        });
+        document.getElementById('cartIcon').addEventListener('mouseleave', function() {
+            this.style.transform = 'scale(1)';
+        });
+    </script>
+</body>
+</html>

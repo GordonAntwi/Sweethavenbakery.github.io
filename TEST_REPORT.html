@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order System Test</title>
+</head>
+<body style="font-family: Arial; padding: 2rem; background: #f0f0f0;">
+    <h1>💰 Order System Test Report</h1>
+    
+    <div style="background: white; padding: 2rem; border-radius: 10px; margin-bottom: 2rem;">
+        <h2>✅ What's Been Fixed:</h2>
+        <ul style="line-height: 1.8;">
+            <li><strong>Order Modal:</strong> Rebuilt with full product tabs (Pastries, Cakes, Pies, Drinks, Cart)</li>
+            <li><strong>Product Display:</strong> Each product shows emoji, name, and price with "Add to Cart" button</li>
+            <li><strong>Cart Management:</strong> Items display with quantity controls, remove button, and subtotal</li>
+            <li><strong>Checkout Form:</strong> Collects name, email, phone, delivery method, address, date, notes</li>
+            <li><strong>Price Extraction:</strong> Complete order summary shows all item prices for negotiation</li>
+            <li><strong>order Summary:</strong> Displays subtotal, delivery fee, tax (8%), and total</li>
+            <li><strong>Order Submission:</strong> Shows detailed alert with all prices + logs full JSON for backend</li>
+            <li><strong>Tab Switching:</strong> Fixed to use display: none/block instead of classes</li>
+            <li><strong>CSS Styles:</strong> Added missing styles for order items, tabs, cart items</li>
+        </ul>
+    </div>
+
+    <div style="background: #fff3cd; padding: 2rem; border-radius: 10px; margin-bottom: 2rem; border-left: 4px solid #ffc107;">
+        <h2>🎯 Using the Order System (Price Negotiation Feature):</h2>
+        <ol style="line-height: 2;">
+            <li><strong>Click "Order Online"</strong> button or floating cart icon 🛒</li>
+            <li><strong>Select items from tabs</strong> (Pastries, Cakes, Pies, Drinks)</li>
+            <li><strong>Click "Add to Cart"</strong> on any item</li>
+            <li><strong>Switch to "Cart" tab</strong> to review your items with prices</li>
+            <li><strong>Fill checkout form</strong> with your info and delivery details</li>
+            <li><strong>Click "Complete Order & Submit for Negotiation"</strong></li>
+            <li><strong>Alert shows:</strong>
+                <ul>
+                    <li>Each item with quantity and individual price:</li>
+                    <li style="color: #d32f2f; margin-left: 2rem;">🥐 Butter Croissant (Qty: 1) @ ₵4.25 each = ₵4.25</li>
+                    <li>Subtotal, delivery fee, tax, and final TOTAL amount</li>
+                    <li>Full order details for you to discuss pricing</li>
+                </ul>
+            </li>
+            <li><strong>JavaScript Console</strong> logs full order JSON with:
+                <ul style="margin-left: 1rem;">
+                    <li>customer info (name, email, phone)</li>
+                    <li>array of items with prices</li>
+                    <li>delivery details</li>
+                    <li>all calculations</li>
+                    <li>timestamp</li>
+                </ul>
+            </li>
+        </ol>
+    </div>
+
+    <div style="background: #e8f5e9; padding: 2rem; border-radius: 10px; margin-bottom: 2rem; border-left: 4px solid #4caf50;">
+        <h2>💬 For Price Negotiation:</h2>
+        <p><strong>Process:</strong></p>
+        <ol style="margin-left: 1rem; line-height: 1.8;">
+            <li>Customer submits order with all prices visible</li>
+            <li>You receive alert + console log with itemized prices</li>
+            <li>Contact customer using their email/phone from the form</li>
+            <li>Discuss & negotiate each line item if needed</li>
+            <li>Confirm final pricing and proceed with payment</li>
+        </ol>
+        <p style="margin-top: 1rem; color: #555;"><strong>Backend Integration Ready:</strong> The JavaScript console logs a complete JSON object that can be sent to your server's `/api/orders` endpoint (uncomment line in handleCheckout() if you set up a backend).</p>
+    </div>
+
+    <div style="background: #e3f2fd; padding: 2rem; border-radius: 10px;">
+        <h2>📋 Order JSON Structure (in Console):</h2>
+        <pre style="background: #f5f5f5; padding: 1rem; border-radius: 5px; overflow-x: auto; font-size: 0.9rem; line-height: 1.5;">
+{
+  "customer": {
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "+1 234 567 8900"
+  },
+  "items": [
+    {
+      "id": "p1",
+      "name": "Butter Croissant",
+      "price": 4.25,
+      "quantity": 2
+    }
+  ],
+  "delivery": {
+    "method": "shipping",
+    "address": "123 Main St",
+    "date": "2026-02-28"
+  },
+  "notes": "Special instructions here",
+  "subtotal": 8.50,
+  "tax": 0.68,
+  "delivery_fee": 15.00,
+  "total": 24.18,
+  "submitted_at": "2026-02-21T10:30:00.000Z"
+}
+        </pre>
+    </div>
+
+    <div style="text-align: center; margin-top: 3rem; color: #666;">
+        <p>🚀 <strong>Ready to test!</strong> Open <code style="background: #f0f0f0; padding: 0.25rem 0.5rem;">index.html</code> in your browser</p>
+        <p>💾 Open Developer Console (F12) to see order JSON logs</p>
+    </div>
+
+    <script>
+        console.log('%c🎉 Sweet Haven Bakery - Order System Ready!', 'font-size: 20px; font-weight: bold; color: #FF69B4;');
+        console.log('%cAll prices are captured and ready for negotiation.', 'font-size: 14px; color: #8B4513;');
+    </script>
+</body>
+</html>

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Sweet Haven Bakery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- ==================== PAGE LOADER ==================== -->
+    <div class="loader" id="loader">
+        <div class="loader-spinner">🥐</div>
+    </div>
+
+    <!-- ==================== FLOATING BACKGROUND ELEMENTS ==================== -->
+    <div class="floating-elements">
+        <div class="floating-icon">🥐</div>
+        <div class="floating-icon">🎂</div>
+        <div class="floating-icon">☕</div>
+        <div class="floating-icon">🥧</div>
+        <div class="floating-icon">🧁</div>
+        <div class="floating-icon">🍰</div>
+    </div>
+
+    <!-- ==================== HEADER & NAVIGATION ==================== -->
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo">
+                <span>🥐</span>
+                <span>Sweet Haven Bakery</span>
+            </a>
+            <button class="mobile-menu" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="order-btn" onclick="openOrderModal()">Order Online</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ==================== PAGE HERO ==================== -->
+    <section class="hero">
+        <div class="container">
+            <h1>Our Shop</h1>
+            <p>Browse our complete selection of artisan bakery items</p>
+        </div>
+    </section>
+
+    <!-- ==================== PASTRIES SECTION ==================== -->
+    <section id="pastries">
+        <div class="container">
+            <h2 class="section-title">French Pastries</h2>
+            <p class="section-subtitle">Authentic viennoiserie crafted with European butter</p>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Butter Croissant.jpg" alt="Butter Croissant"></div>
+                    <div class="product-info">
+                        <h3>Butter Croissant</h3>
+                        <p>Classic French croissant with 64 perfectly laminated layers of premium butter</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Butter Croissant', 4.25)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Pain au Chocolat.jpg" alt="Pain au Chocolat"></div>
+                    <div class="product-info">
+                        <h3>Pain au Chocolat</h3>
+                        <p>Buttery pastry wrapped around rich Belgian dark chocolate</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Pain au Chocolat', 4.75)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Fruit Danish.jpg" alt="Fruit Danish"></div>
+                    <div class="product-info">
+                        <h3>Fruit Danish</h3>
+                        <p>Flaky Danish pastry with seasonal fruit and vanilla cream</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Fruit Danish', 5.00)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Chocolate Éclair.jpg" alt="Chocolate Éclair"></div>
+                    <div class="product-info">
+                        <h3>Chocolate Éclair</h3>
+                        <p>Light choux pastry filled with vanilla cream, topped with glossy chocolate</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Chocolate Éclair', 5.50)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Almond Croissant.jpg" alt="Almond Croissant"></div>
+                    <div class="product-info">
+                        <h3>Almond Croissant</h3>
+                        <p>Croissant filled with almond cream, topped with sliced almonds</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Almond Croissant', 5.25)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Cinnamon Roll.jpg" alt="Cinnamon Roll"></div>
+                    <div class="product-info">
+                        <h3>Cinnamon Roll</h3>
+                        <p>Soft brioche dough swirled with cinnamon and cream cheese frosting</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Cinnamon Roll', 4.50)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CAKES SECTION ==================== -->
+    <section id="cakes" style="background-color: var(--light);">
+        <div class="container">
+            <h2 class="section-title">Celebration Cakes</h2>
+            <p class="section-subtitle">Custom cakes for every special occasion</p>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Red Velvet Cake.jpg" alt="Red Velvet Cake"></div>
+                    <div class="product-info">
+                        <h3>Red Velvet Cake</h3>
+                        <p>Velvety cocoa cake with cream cheese frosting - serves 8-10</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Red Velvet Cake', 42.00)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Chocolate Fudge Cake.jpg" alt="Chocolate Fudge Cake"></div>
+                    <div class="product-info">
+                        <h3>Chocolate Fudge Cake</h3>
+                        <p>Rich layers of chocolate cake with dark chocolate ganache</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Chocolate Fudge Cake', 45.00)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Vanilla Bean Cake.jpg" alt="Vanilla Bean Cake"></div>
+                    <div class="product-info">
+                        <h3>Vanilla Bean Cake</h3>
+                        <p>Classic vanilla cake with Madagascar vanilla buttercream</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Vanilla Bean Cake', 38.00)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Carrot Cake.jpg" alt="Carrot Cake"></div>
+                    <div class="product-info">
+                        <h3>Carrot Cake</h3>
+                        <p>Spiced cake with carrots, walnuts & cream cheese frosting</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Carrot Cake', 40.00)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Lemon Layer Cake.jpg" alt="Lemon Layer Cake"></div>
+                    <div class="product-info">
+                        <h3>Lemon Layer Cake</h3>
+                        <p>Light lemon cake with lemon curd and Italian meringue</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Lemon Layer Cake', 41.00)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Hazelnut Praline Cake.jpg" alt="Hazelnut Praline Cake"></div>
+                    <div class="product-info">
+                        <h3>Hazelnut Praline Cake</h3>
+                        <p>Hazelnut sponge with praline buttercream and caramelized hazelnuts</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Hazelnut Praline Cake', 44.00)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PIES SECTION ==================== -->
+    <section id="pies">
+        <div class="container">
+            <h2 class="section-title">Artisan Pies</h2>
+            <p class="section-subtitle">Traditional recipes with a modern twist</p>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Classic Apple Pie.jpg" alt="Classic Apple Pie"></div>
+                    <div class="product-info">
+                        <h3>Classic Apple Pie</h3>
+                        <p>Granny Smith apples with cinnamon in all-butter crust</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Classic Apple Pie', 28.00)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Bourbon Pecan Pie.jpg" alt="Bourbon Pecan Pie"></div>
+                    <div class="product-info">
+                        <h3>Bourbon Pecan Pie</h3>
+                        <p>Toasted pecans in bourbon-spiked caramel filling</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Bourbon Pecan Pie', 30.00)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Meat Pie.jpg" alt="Meat Pie"></div>
+                    <div class="product-info">
+                        <h3>Meat Pie</h3>
+                        <p>Tart Montmorency cherries with lattice top crust</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Meat Pie', 29.00)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Cookie.jpg" alt="Cookie"></div>
+                    <div class="product-info">
+                        <h3>Cookies</h3>
+                        <p>Smooth pumpkin custard with warm spices and whipped cream</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Pumpkin Spice Pie', 27.00)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Strawberry Rhubarb Pie.jpg" alt="Strawberry Rhubarb Pie"></div>
+                    <div class="product-info">
+                        <h3>Strawberry Rhubarb Pie</h3>
+                        <p>Fresh strawberries and rhubarb in flaky butter crust</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Strawberry Rhubarb Pie', 28.00)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Fry Chips.jpg" alt="Fry Chips"></div>
+                    <div class="product-info">
+                        <h3>Fry Chips</h3>
+                        <p>Tangy key lime filling with graham cracker crust and meringue</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Key Lime Pie', 26.00)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DRINKS SECTION ==================== -->
+    <section id="drinks" style="background-color: var(--light);">
+        <div class="container">
+            <h2 class="section-title">Artisan Beverages</h2>
+            <p class="section-subtitle">Premium coffee, tea & specialty drinks</p>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image"><img src="images/sobolo.jpg" alt="sobolo"></div>
+                    <div class="product-info">
+                        <h3>Sobolo</h3>
+                        <p>Single origin, freshly roasted beans with rich crema</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Sobolo', 3.50)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Zonkomi.png" alt="Zonkomi"></div>
+                    <div class="product-info">
+                        <h3>Zonkomi</h3>
+                        <p>Double espresso with velvety steamed milk and microfoam</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Zonkomi', 5.00)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Home Made Yoghurt.jpg" alt="Home Made Yoghurt"></div>
+                    <div class="product-info">
+                        <h3>Home Made Yoghurt</h3>
+                        <p>Premium black tea with bergamot and lavender notes</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Home Made Yoghurt', 4.00)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Millet Drink.jpg" alt="Millet Drink"></div>
+                    <div class="product-info">
+                        <h3>Millet Drink</h3>
+                        <p>Valrhona chocolate with steamed milk and whipped cream</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Millet Drink', 4.75)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Tigernut Drink.jpg" alt="Tigernut Drink"></div>
+                    <div class="product-info">
+                        <h3>Tigernut Drink</h3>
+                        <p>Ceremonial grade matcha whisked with oat milk</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Tigernut Drink', 5.50)">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image"><img src="images/Fresh Lemonade.jpg" alt="Fresh Lemonade"></div>
+                    <div class="product-info">
+                        <h3>Fresh Lemonade</h3>
+                        <p>House-made with organic lemons and honey</p>
+                        <button class="btn" style="width: 100%; margin-top: 1rem; padding: 10px;" onclick="addToCart('Fresh Lemonade', 4.25)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== NEWSLETTER SECTION ==================== -->
+    <div class="newsletter">
+        <div class="container">
+            <h3>Stay Connected</h3>
+            <p>Subscribe for exclusive offers and new product launches</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sweet Haven Bakery</h3>
+                    <p>Artisan baked goods made with love since 2024.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="index.html#order">Nationwide Shipping</a></li>
+                        <li><a href="index.html#order">Local Pickup</a></li>
+                        <li><a href="index.html#order">Catering</a></li>
+                        <li><a href="events.html">Workshops</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">(059) 313-3811</a></li>
+                        <li><a href="#">hello@sweethavenbakery.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sweet Haven Bakery. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING CART ICON ==================== -->
+    <div class="cart-icon" onclick="openOrderModal()" id="cartIcon" style="position: fixed; bottom: 30px; right: 30px; background: linear-gradient(135deg, var(--pink), var(--blue)); color: white; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; cursor: pointer; box-shadow: 0 5px 20px rgba(255, 105, 180, 0.4); z-index: 9999; transition: transform 0.3s;">
+        🛒
+        <span class="cart-badge" id="cartBadge" style="position: absolute; top: -5px; right: -5px; background-color: #ff4444; color: white; width: 25px; height: 25px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.9rem; font-weight: bold;">0</span>
+    </div>
+
+    <!-- ==================== ORDER MODAL (REUSED FROM INDEX) ==================== -->
+    <div id="orderModal" class="modal" style="display: none; position: fixed; z-index: 10000; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.7); overflow-y: auto;">
+        <div style="background-color: white; margin: 2% auto; padding: 0; border-radius: 15px; max-width: 900px; box-shadow: 0 10px 50px rgba(0,0,0,0.3);">
+            <div style="background: linear-gradient(135deg, var(--pink), var(--blue)); color: white; padding: 2rem; border-radius: 15px 15px 0 0; display: flex; justify-content: space-between; align-items: center;">
+                <h2 style="margin: 0; font-size: 2rem;">🛍️ Your Cart</h2>
+                <button class="close-modal" onclick="closeOrderModal()" style="background: none; border: none; color: white; font-size: 2rem; cursor: pointer;">×</button>
+            </div>
+            <div style="padding: 2rem;">
+                <div id="cartItems"></div>
+                <div style="margin-top: 2rem; padding: 2rem; background-color: white; border: 2px solid #eee; border-radius: 10px;">
+                    <form style="display: grid; gap: 1rem;" onsubmit="handleCheckout(event)">
+                        <input type="text" placeholder="Your Name" required style="padding: 12px; border: 2px solid #ddd; border-radius: 8px;">
+                        <input type="email" placeholder="Your Email" required style="padding: 12px; border: 2px solid #ddd; border-radius: 8px;">
+                        <button type="submit" class="btn" style="margin: 0;">Complete Order 🎉</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="js/script.js"></script>
+    <script>
+        function handleCheckout(event) {
+            event.preventDefault();
+            if (cart.length === 0) {
+                alert('❌ Your cart is empty!');
+                return;
+            }
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            alert(`✅ Order Confirmed!\n\nTotal: ₵${total.toFixed(2)}\n\nThank you!`);
+            cart = [];
+            updateCart();
+            closeOrderModal();
+        }
+
+        document.getElementById('cartIcon').addEventListener('mouseenter', function() {
+            this.style.transform = 'scale(1.1)';
+        });
+        document.getElementById('cartIcon').addEventListener('mouseleave', function() {
+            this.style.transform = 'scale(1)';
+        });
+    </script>
+</body>
+</html>
